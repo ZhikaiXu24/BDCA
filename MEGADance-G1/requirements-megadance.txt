@@ -1,0 +1,16 @@
+# Linux x86_64, Python 3.11. Install PyTorch and build tools first (README).
+numpy==1.26.4
+scipy==1.17.1
+essentia==2.1b6.dev1110
+librosa==0.11.0
+soundfile==0.12.1
+numba==0.61.2
+smplx==0.1.28
+chumpy==0.70
+kornia==0.6.12
+PyYAML==6.0.4
+einops==0.8.2
+einx==0.3.0
+vector-quantize-pytorch==1.23.2
+transformers==4.46.3
+tqdm==4.67.1

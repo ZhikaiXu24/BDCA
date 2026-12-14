@@ -1,0 +1,5 @@
+# G1 retargeting, V4 editing and rendering (Python 3.11)
+numpy==1.26.4
+scipy==1.15.3
+mujoco==3.3.4
+PyOpenGL==3.1.9

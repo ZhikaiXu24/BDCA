@@ -1,0 +1,42 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv*/
+.conda/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# External projects, model weights and local data
+/MEGADance/
+/Pretrained/
+/output/
+/outputs/
+/inputs/
+/work/
+*.pkl
+*.pth
+*.pt
+*.safetensors
+*.ckpt
+*.npy
+*.npz
+*.bvh
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.mp4
+*.mov
+*.log
+
+# Editor and machine-specific files
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
