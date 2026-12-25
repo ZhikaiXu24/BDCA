@@ -1,0 +1,5 @@
+# Set before development. All other real-capture G1Moves clips are blind evaluation.
+revision: 9ed267dcd6d1938e31eb4068dfead483b76f817c
+dataset: exptech/g1-moves
+dev: [B_DadDance, B_SpiralDance, J_Dance17_Shuffle, J_Dance5_Hype, B_SpinKarate, M_Move1, M_ShortMove13, B_HandsUp]
+exclude_video: [V_Rocamena, V_PullOver]

@@ -1,0 +1,9 @@
+# Withheld from all margin edits. Intermediate friction and constant extra mass.
+extra_d0_m9: {delay: 0, friction: 0.9, payload: 0.4}
+extra_d0_m11: {delay: 0, friction: 1.1, payload: 0.4}
+extra_d5_m9: {delay: 1, friction: 0.9, payload: 0.4}
+extra_d5_m11: {delay: 1, friction: 1.1, payload: 0.4}
+extra_d10_m9: {delay: 2, friction: 0.9, payload: 0.4}
+extra_d10_m11: {delay: 2, friction: 1.1, payload: 0.4}
+extra_d15_m9: {delay: 3, friction: 0.9, payload: 0.4}
+extra_d15_m11: {delay: 3, friction: 1.1, payload: 0.4}

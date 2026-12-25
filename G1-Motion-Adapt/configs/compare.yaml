@@ -1,0 +1,3 @@
+# Independent policies. All entries use the same unedited baseline.
+strong: {mode: strong}
+strong_replace: {mode: strong, turning: remove, jumping: remove, high_kick: remove, deep_squat: remove}

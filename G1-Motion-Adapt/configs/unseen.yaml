@@ -1,0 +1,3 @@
+# Only use after the motion candidates have been locked at 5 ms nominal delay.
+lag15: {delay: 3}
+low_mu: {delay: 1, friction: 0.8}

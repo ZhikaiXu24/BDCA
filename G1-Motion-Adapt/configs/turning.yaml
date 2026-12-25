@@ -1,0 +1,11 @@
+# Post-hoc comparison of softer landings while keeping full turns.
+# All use low leg lifts, no frame or input specific settings.
+strong_low: {mode: strong, high_kick: remove}
+medium_auto_soft: {mode: medium, turning: auto, high_kick: remove, jumping: reduce}
+medium_auto_step: {mode: medium, turning: auto, high_kick: remove, jumping: remove}
+medium_preserve_soft: {mode: medium, turning: preserve, high_kick: remove, jumping: reduce}
+medium_preserve_step: {mode: medium, turning: preserve, high_kick: remove, jumping: remove}
+strong_auto_soft: {mode: strong, turning: auto, high_kick: remove, jumping: reduce}
+strong_auto_step: {mode: strong, turning: auto, high_kick: remove, jumping: remove}
+strong_preserve_soft: {mode: strong, turning: preserve, high_kick: remove, jumping: reduce}
+strong_preserve_step: {mode: strong, turning: preserve, high_kick: remove, jumping: remove}

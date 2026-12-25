@@ -1,0 +1,11 @@
+# Each alternative starts from the same unedited retargeted G1 motion.
+medium: {mode: medium}
+light: {mode: light}
+strong: {mode: strong}
+no_turn: {mode: medium, turning: remove}
+strong_keep: {mode: strong, turning: preserve}
+half_turn: {mode: medium, turning: reduce}
+no_jump: {mode: medium, jumping: remove}
+low_kick: {mode: medium, high_kick: remove}
+no_squat: {mode: medium, deep_squat: remove}
+grounded: {mode: strong, turning: remove, jumping: remove}

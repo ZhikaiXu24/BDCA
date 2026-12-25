@@ -1,0 +1,7 @@
+# Further combinations of existing options. Each one starts at the same raw motion.
+medium_step: {mode: medium, high_kick: remove, turning: remove}
+strong_step: {mode: strong, high_kick: remove, turning: remove}
+medium_pivot: {mode: medium, high_kick: remove, turning: preserve}
+strong_pivot: {mode: strong, high_kick: remove, turning: preserve}
+medium_floor: {mode: medium, high_kick: remove, turning: remove, jumping: remove}
+strong_floor: {mode: strong, high_kick: remove, turning: remove, jumping: remove}

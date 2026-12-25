@@ -1,0 +1,14 @@
+third_party/
+inputs/
+weights/
+outputs/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+*.log
+*.npz
+*.mp4
+MUJOCO_LOG.TXT
+.ruff_cache/

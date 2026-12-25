@@ -1,0 +1,14 @@
+# Final confirmation only. Not used for any adaptation or ranking.
+# The chosen seven profiles and their unedited control were locked before these runs.
+confirm_0_mu085: {delay: 0, friction: 0.85, payload: 0.2}
+confirm_0_mu100: {delay: 0, friction: 1, payload: 0.6}
+confirm_0_mu115: {delay: 0, friction: 1.15, payload: 0.3}
+confirm_5_mu085: {delay: 1, friction: 0.85, payload: 0.2}
+confirm_5_mu100: {delay: 1, friction: 1, payload: 0.6}
+confirm_5_mu115: {delay: 1, friction: 1.15, payload: 0.3}
+confirm_10_mu085: {delay: 2, friction: 0.85, payload: 0.2}
+confirm_10_mu100: {delay: 2, friction: 1, payload: 0.6}
+confirm_10_mu115: {delay: 2, friction: 1.15, payload: 0.3}
+confirm_15_mu085: {delay: 3, friction: 0.85, payload: 0.2}
+confirm_15_mu100: {delay: 3, friction: 1, payload: 0.6}
+confirm_15_mu115: {delay: 3, friction: 1.15, payload: 0.3}

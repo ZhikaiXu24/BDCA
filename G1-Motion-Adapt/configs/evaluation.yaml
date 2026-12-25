@@ -1,0 +1,8 @@
+# Fixed before refinement. Evaluates a free-standing dance incl. transitions.
+nominal: {delay: 1}
+zero: {delay: 0}
+lag10: {delay: 2}
+lag15: {delay: 3}
+low_mu: {delay: 1, friction: 0.8}
+high_mu: {delay: 1, friction: 1.2}
+mass: {delay: 1, payload: 0.8}

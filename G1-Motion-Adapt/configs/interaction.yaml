@@ -1,0 +1,14 @@
+# Secondary interaction check, after choosing nominal and reduced-leg-height candidates.
+# Full Cartesian product of two frictions, three non-nominal timings and two masses.
+delay0_mu8_mass0: {delay: 0, friction: 0.8, payload: 0}
+delay0_mu8_mass8: {delay: 0, friction: 0.8, payload: 0.8}
+delay0_mu12_mass0: {delay: 0, friction: 1.2, payload: 0}
+delay0_mu12_mass8: {delay: 0, friction: 1.2, payload: 0.8}
+delay10_mu8_mass0: {delay: 2, friction: 0.8, payload: 0}
+delay10_mu8_mass8: {delay: 2, friction: 0.8, payload: 0.8}
+delay10_mu12_mass0: {delay: 2, friction: 1.2, payload: 0}
+delay10_mu12_mass8: {delay: 2, friction: 1.2, payload: 0.8}
+delay15_mu8_mass0: {delay: 3, friction: 0.8, payload: 0}
+delay15_mu8_mass8: {delay: 3, friction: 0.8, payload: 0.8}
+delay15_mu12_mass0: {delay: 3, friction: 1.2, payload: 0}
+delay15_mu12_mass8: {delay: 3, friction: 1.2, payload: 0.8}
