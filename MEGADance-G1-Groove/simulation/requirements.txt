@@ -1,0 +1,10 @@
+# Linux x86-64, Python 3.10. Separate environment from the motion editor.
+numpy==2.2.6
+scipy==1.15.3
+mujoco==3.12.0
+PyYAML==6.0.5
+linuxfd==1.5
+onnxruntime==1.23.2
+fast_simplification==0.2.0
+moderngl==5.13.0
+pillow==12.3.0
